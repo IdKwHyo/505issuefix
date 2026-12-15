@@ -1,0 +1,4 @@
+{"code":1000,"ended":1,"reason":"agent","stops":1,"timersDuringCall":2,"timersAfterEnd":0,"inputStillAttached":false}
+{"code":1011,"ended":1,"reason":"error","stops":1,"timersDuringCall":2,"timersAfterEnd":0,"inputStillAttached":false}
+1000 sessions observed
+Process status: 0

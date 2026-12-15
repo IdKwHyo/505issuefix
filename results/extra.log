@@ -1,0 +1,39 @@
+PASS src/api/resources/conversationalAi/conversation/__tests__/Conversation.test.ts (39.872 s)
+  Conversation
+    constructor
+      ✓ should initialize with correct properties (43 ms)
+      ✓ should accept callback functions (10 ms)
+    startSession
+      ✓ should start a session without auth (686 ms)
+      ✓ should start a session with auth (23 ms)
+      ✓ should throw error if session already started (272 ms)
+    message handling
+      ✓ should send user messages (25 ms)
+      ✓ should register user activity (43 ms)
+      ✓ should send contextual updates (24 ms)
+      ✓ should send multimodal message with text and file (13 ms)
+      ✓ should send multimodal message with text only (9 ms)
+      ✓ should send multimodal message with file only (14 ms)
+      ✓ should send multimodal message with fileIds and dual-send file (14 ms)
+      ✓ should throw error when sending multimodal message without text, fileId, or fileIds (31 ms)
+      ✓ should throw error when sending message without active session (1 ms)
+    message receiving
+      ✓ should handle conversation initiation metadata (22 ms)
+      ✓ should handle agent responses (11 ms)
+      ✓ should handle user transcripts (6 ms)
+      ✓ should handle audio messages (38 ms)
+      ✓ should handle ping messages (12 ms)
+    client tools integration
+      ✓ should handle client tool calls (14 ms)
+    session management
+      ✓ should properly end session (25 ms)
+      ✓ should emit session events (14 ms)
+    audio integration
+      ✓ should start audio interface on session start (4 ms)
+      ✓ should stop audio interface on session end (3 ms)
+
+Test Suites: 1 passed, 1 total
+Tests:       24 passed, 24 total
+Snapshots:   0 total
+Time:        41.095 s
+Ran all test suites.

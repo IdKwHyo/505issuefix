@@ -1,0 +1,27 @@
+Running one project: unit
+PASS unit tests/custom/conversation.test.ts (12.586 s)
+  Conversation session end
+    ✓ stops audio before reporting server close 1000 (27 ms)
+    ✓ stops audio before reporting server close 1011 (4 ms)
+    ✓ emits session_ended once however many times endSession is called (2 ms)
+    ✓ emits session_ended once when the socket closes synchronously inside endSession (3 ms)
+    ✓ does not emit session_ended again when endSession follows a server close (3 ms)
+    ✓ reports the user as having ended a session ended with endSession (1 ms)
+    ✓ reports the agent as having ended a session after an end_call (2 ms)
+    ✓ reports an error as having ended a session the server closed abnormally (1 ms)
+    ✓ reports an error as having ended a session after a socket error (4 ms)
+    ✓ reports an error as having ended a session when sending audio fails (4 ms)
+  Conversation initiation client data
+    ✓ sends every initiation field the application sets (4 ms)
+    ✓ sends an empty procedure list, which disables the agent's procedures (6 ms)
+    ✓ leaves out the fields the application does not set
+    ✓ identifies itself as node_js_sdk at this package's version (1 ms)
+  Conversation URL
+    ✓ identifies itself as node_js_sdk on the public agent URL (67 ms)
+    ✓ identifies itself as node_js_sdk on the signed URL (4 ms)
+
+Test Suites: 1 passed, 1 total
+Tests:       16 passed, 16 total
+Snapshots:   0 total
+Time:        13.41 s, estimated 17 s
+Ran all test suites within paths "tests/custom/conversation.test.ts".

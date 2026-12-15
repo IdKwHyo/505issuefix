@@ -1,0 +1,63 @@
+Running one project: unit
+FAIL unit tests/custom/conversation.test.ts (16.548 s)
+  Conversation session end
+    ✕ stops audio before reporting server close 1000 (19 ms)
+    ✕ stops audio before reporting server close 1011 (3 ms)
+    ✓ emits session_ended once however many times endSession is called (1 ms)
+    ✓ emits session_ended once when the socket closes synchronously inside endSession (4 ms)
+    ✓ does not emit session_ended again when endSession follows a server close (6 ms)
+    ✓ reports the user as having ended a session ended with endSession (1 ms)
+    ✓ reports the agent as having ended a session after an end_call (3 ms)
+    ✓ reports an error as having ended a session the server closed abnormally (2 ms)
+    ✓ reports an error as having ended a session after a socket error (5 ms)
+    ✓ reports an error as having ended a session when sending audio fails (5 ms)
+  Conversation initiation client data
+    ✓ sends every initiation field the application sets (2 ms)
+    ✓ sends an empty procedure list, which disables the agent's procedures (1 ms)
+    ✓ leaves out the fields the application does not set (2 ms)
+    ✓ identifies itself as node_js_sdk at this package's version (2 ms)
+  Conversation URL
+    ✓ identifies itself as node_js_sdk on the public agent URL (202 ms)
+    ✓ identifies itself as node_js_sdk on the signed URL (7 ms)
+
+  ● Conversation session end › stops audio before reporting server close 1000
+
+    expect(jest.fn()).toHaveBeenCalledTimes(expected)
+
+    Expected number of calls: 1
+    Received number of calls: 0
+
+      72 |
+      73 |         expect(sessionEnded).toHaveBeenCalledTimes(1);
+    > 74 |         expect(stop).toHaveBeenCalledTimes(1);
+         |                      ^
+      75 |         expect(stop.mock.invocationCallOrder[0]).toBeLessThan(sessionEnded.mock.invocationCallOrder[0]);
+      76 |         expect(audio.input).toBeUndefined();
+      77 |     });
+
+      at tests/custom/conversation.test.ts:74:22
+      at fulfilled (tests/custom/conversation.test.ts:5:58)
+
+  ● Conversation session end › stops audio before reporting server close 1011
+
+    expect(jest.fn()).toHaveBeenCalledTimes(expected)
+
+    Expected number of calls: 1
+    Received number of calls: 0
+
+      72 |
+      73 |         expect(sessionEnded).toHaveBeenCalledTimes(1);
+    > 74 |         expect(stop).toHaveBeenCalledTimes(1);
+         |                      ^
+      75 |         expect(stop.mock.invocationCallOrder[0]).toBeLessThan(sessionEnded.mock.invocationCallOrder[0]);
+      76 |         expect(audio.input).toBeUndefined();
+      77 |     });
+
+      at tests/custom/conversation.test.ts:74:22
+      at fulfilled (tests/custom/conversation.test.ts:5:58)
+
+Test Suites: 1 failed, 1 total
+Tests:       2 failed, 14 passed, 16 total
+Snapshots:   0 total
+Time:        17.313 s
+Ran all test suites within paths "tests/custom/conversation.test.ts".

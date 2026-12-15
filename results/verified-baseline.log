@@ -1,0 +1,4 @@
+{"code":1000,"ended":1,"reason":"agent","stops":0,"timersDuringCall":2,"timersAfterEnd":2,"inputStillAttached":true}
+{"code":1011,"ended":1,"reason":"error","stops":0,"timersDuringCall":2,"timersAfterEnd":2,"inputStillAttached":true}
+2 sessions observed
+Process status: still active two seconds AFTER close
